@@ -4,9 +4,9 @@ This is a forked repository. Have a look at
 
 |_.branch|_.VIM 7.3 branches|
 |macvim73-kaoriya|VIM 7.3 + MacVim 7.3 + KaoriYa patch (for MacVim-KaoriYa binary release)|
-|macvim73|VIM 7.3 + MacVim 7.3|
+|macvim73|VIM 7.3 + MacVim 7.3 (MacVim original branch)|
 |kaoriya73|VIM 7.3 + KaoriYa patch|
-|vim73|VIM 7.3 original|
+|vim73|VIM 7.3 (VIM original branch)|
 
 |_.branch|_.VIM 7.2 branches|
 |master|VIM 7.2 + MacVim + KaoriYa patch|

@@ -2,14 +2,6 @@ This is a forked repository. Have a look at
         "b4winckler's macvim wiki":/b4winckler/macvim
         for more information.
 
-|_.branch|_.VIM 7.3 branches|
-|macvim73-kaoriya|VIM 7.3 + MacVim 7.3 + KaoriYa patch (for MacVim-KaoriYa binary release)|
-|macvim73|VIM 7.3 + MacVim 7.3 (MacVim original branch)|
-|kaoriya73|VIM 7.3 + KaoriYa patch|
-|vim73|VIM 7.3 (VIM original branch)|
-
-|_.branch|_.VIM 7.2 branches|
-|master|VIM 7.2 + MacVim + KaoriYa patch|
-|kaoriya|VIM 7.2 + KaoriYa patch|
-|vim|VIM 7.2|
-|gh-pages|github web pages|
+|_.branch|_.description|
+|master|VIM + MacVim + KaoriYa patch + MacVim-KaoriYa modification (for MacVim-KaoriYa binary release)|
+|kaoriya|VIM + KaoriYa patch|

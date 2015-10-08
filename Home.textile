@@ -1,7 +1,1 @@
-This is a forked repository. Have a look at
-        "b4winckler's macvim wiki":/b4winckler/macvim
-        for more information.
-
-|_.branch|_.description|
-|master|VIM + MacVim + KaoriYa patch + MacVim-KaoriYa modification (for MacVim-KaoriYa binary release)|
-|kaoriya|VIM + KaoriYa patch|
+"https://github.com/splhack/macvim-kaoriya":https://github.com/splhack/macvim-kaoriya
